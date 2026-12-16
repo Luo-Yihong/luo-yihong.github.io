@@ -22,6 +22,8 @@ Academic Service: reviewer for ICML, ICLR, NeurIPS, CVPR, ICCV, etc.
 
 News
 ===
+- **<font style = "color:#FF8000">[11/2026]</font>** We release <a href="https://luo-yihong.github.io/iTDM/">iTDM</a>, a principled forward diffusion RL method via Instantaneous Trajectory Distribution Matching that eliminates the **behavior–policy mismatch and baseline-induced gradient drift** in existing forward diffusion RL methods (e.g., DGPO, DiffusionNFT, AWM), achieving exact baseline invariance across both online and offline RL. **iTDM converges nearly 3× faster on GenEval2 (scaling smoothly to 0.87 without collapse) and scales effectively to the 5.6B FLUX.3 Klein Base model**.
+- **<font style = "color:#FF8000">[11/2026]</font>** We release <a href="https://luo-yihong.github.io/VA-TDM/">VA-TDM</a>, built on Velocity Adversarial Distillation (VAD) to **unify score distillation, Fisher-based matching, and moment matching** (while also explaining heuristic MMD updates) for few-step diffusion models. **VA-TDM achieves SOTA 4-step generation across SD3.5-Medium and FLUX.2-Klein 4B, and scales effectively to 33B MiniMax-H3 audio-video generation**.
 - **<font style = "color:#FF8000">[05/2026]</font>** Our <a href="https://arxiv.org/abs/2603.07700">TDM-R1</a> is accepted to ***ICML 2026***🎉🎉🎉. 
 - **<font style = "color:#FF8000">[04/2026]</font>** One co-first author paper, <a href="https://arxiv.org/abs/2512.06356">DART</a>, is accepted to ***SIGIR 2026***🎉🎉🎉
 - **<font style = "color:#FF8000">[03/2026]</font>** We release <a href="https://arxiv.org/abs/2603.07700">TDM-R1</a>, ***the first RL framework for few-step diffusion models with non-differentiable rewards on scales***.
@@ -41,6 +43,18 @@ Publications
 ===
 
 (<em><sup>*</sup> denotes co-first authors</em>)
+
+<strong><font style="color:#1f57b8">iTDM: Reinforcing Diffusion Models by Instantaneous Trajectory Distribution Matching
+</font></strong><br />
+**Yihong Luo** <br />
+Preprint 2026 <br />
+[[Paper]](https://arxiv.org/abs/2611.30986) <br />
+
+<strong><font style="color:#1f57b8">VA-TDM: A Unified View for Improving Few-Step Diffusion Models by Velocity Adversarial Distillation
+</font></strong><br />
+**Yihong Luo**, Tianyu Pang, Tianyang Hu <br />
+Preprint 2026 <br />
+[[Paper]](https://arxiv.org/abs/2611.06796) <br />
 
 <strong><font style="color:#1f57b8">TDM-R1: Reinforcing Few-Step Diffusion Models with Non-Differentiable Reward
 </font></strong><br />
