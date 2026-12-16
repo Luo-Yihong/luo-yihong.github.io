@@ -22,7 +22,7 @@ Academic Service: reviewer for ICML, ICLR, NeurIPS, CVPR, ICCV, etc.
 
 News
 ===
-- **<font style = "color:#FF8000">[11/2026]</font>** We release <a href="https://luo-yihong.github.io/iTDM/">iTDM</a>, a principled forward diffusion RL method that eliminates the **behavior–policy mismatch and baseline-induced gradient drift** in existing forward diffusion RL methods, achieving exact baseline invariance across both online and offline RL. **iTDM converges nearly 3× faster on challenging GenEval2**.
+- **<font style = "color:#FF8000">[11/2026]</font>** We release <a href="https://luo-yihong.github.io/iTDM/">iTDM</a>, a principled forward diffusion RL method for both online and offline setup that eliminates the **behavior–policy mismatch and baseline-induced gradient drift** in existing forward diffusion RL methods. **iTDM converges nearly 3× faster on challenging GenEval2**.
 - **<font style = "color:#FF8000">[11/2026]</font>** We release <a href="https://luo-yihong.github.io/VA-TDM/">VA-TDM</a>, built on Velocity Adversarial Distillation (VAD) to **unify score distillation, Fisher-based matching, and moment matching** for few-step diffusion models. **VA-TDM achieves SOTA 4-step generation and scales effectively to 33B MiniMax-H3**.
 - **<font style = "color:#FF8000">[05/2026]</font>** Our <a href="https://arxiv.org/abs/2603.07700">TDM-R1</a> is accepted to ***ICML 2026***🎉🎉🎉. 
 - **<font style = "color:#FF8000">[04/2026]</font>** One co-first author paper, <a href="https://arxiv.org/abs/2512.06356">DART</a>, is accepted to ***SIGIR 2026***🎉🎉🎉
