@@ -145,6 +145,21 @@ Siya Qiu, **Yihong Luo**, Qiong Luo, Jing Tang <br />
 Ocean Engineering (JCR Q1) <br />
 [[Paper]](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9VfuwdsAAAAJ&citation_for_view=9VfuwdsAAAAJ:Tyk-4Ss8FVUC) <br />
 
+<strong><font style="color:#1f57b8">Indexing Spatio-Temporal Maritime Trajectories for Route Prediction</font></strong><br />
+Siya Qiu, **Yihong Luo**, Mauricio Collado, Qiong Luo, Jing Tang <br />
+IEEE TKDE 2026 <br />
+[[Paper]](https://doi.org/10.1109/TKDE.2026.3657211) <br />
+
+<strong><font style="color:#1f57b8">EHRAG: Bridging Semantic Gaps in Lightweight GraphRAG via Hybrid Hypergraph Construction and Retrieval</font></strong><br />
+Yifan Song, Xingjian Tao, Zhicheng Yang, **Yihong Luo**, Jing Tang <br />
+Findings of ACL 2026 <br />
+[[Paper]](https://aclanthology.org/2026.findings-acl.1233/) <br />
+
+<strong><font style="color:#1f57b8">Mitigating Coordinate Prediction Bias from Positional Encoding Failures</font></strong><br />
+Xingjian Tao, Yiwei Wang, Yujun Cai, **Yihong Luo**, Kai Han, Jing Tang <br />
+Findings of ACL 2026 <br />
+[[Paper]](https://aclanthology.org/2026.findings-acl.1034/) <br />
+
 
 
 Education
