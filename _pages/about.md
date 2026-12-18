@@ -22,6 +22,7 @@ Academic Service: reviewer for ICML, ICLR, NeurIPS, CVPR, ICCV, etc.
 
 News
 ===
+- **<font style = "color:#FF8000">[12/2026]</font>** Three papers (including one first author paper, <a href="https://luo-yihong.github.io/VA-TDM/">VA-TDM</a>) are accepted to ***ICLR 2027***🎉🎉🎉
 - **<font style = "color:#FF8000">[11/2026]</font>** We release <a href="https://luo-yihong.github.io/iTDM/">iTDM</a>, a principled forward diffusion RL method for both online and offline setup that eliminates the **behavior–policy mismatch and baseline-induced drift** in existing forward diffusion RL methods. **iTDM converges nearly 3× faster on challenging GenEval2**.
 - **<font style = "color:#FF8000">[11/2026]</font>** We release <a href="https://luo-yihong.github.io/VA-TDM/">VA-TDM</a>, built on Velocity Adversarial Distillation (VAD) to **unify score distillation, Fisher-based matching, and moment matching** for few-step diffusion models. **VA-TDM achieves SOTA 4-step generation and scales effectively to 33B MiniMax-H3**.
 - **<font style = "color:#FF8000">[05/2026]</font>** Our <a href="https://arxiv.org/abs/2603.07700">TDM-R1</a> is accepted to ***ICML 2026***🎉🎉🎉. 
@@ -53,8 +54,18 @@ Preprint 2026 <br />
 <strong><font style="color:#1f57b8">VA-TDM: A Unified View for Improving Few-Step Diffusion Models by Velocity Adversarial Distillation
 </font></strong><br />
 **Yihong Luo**, Tianyu Pang, Tianyang Hu <br />
-Preprint 2026 <br />
+ICLR 2027 <br />
 [[Paper]](https://arxiv.org/abs/2611.06796) <br />
+
+<strong><font style="color:#1f57b8">MemCredit: Reinforcement Learning for Memory-Based Search Agents via Retained-State Credit Assignment
+</font></strong><br />
+Yifan Song, Zhicheng Yang, **Yihong Luo**, Jing Tang <br />
+ICLR 2027 <br />
+
+<strong><font style="color:#1f57b8">Understanding and Enabling Score Distillation in Continuous Diffusion Language Models
+</font></strong><br />
+Hao Jiang, Yujian Chen, Ruixi Chen, **Yihong Luo**, Guang Cheng, Weijian Luo, Tianyang Hu <br />
+ICLR 2027 <br />
 
 <strong><font style="color:#1f57b8">TDM-R1: Reinforcing Few-Step Diffusion Models with Non-Differentiable Reward
 </font></strong><br />
