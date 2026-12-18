@@ -47,7 +47,7 @@ My publications are organized into three categories:
 
 1. [Generative Models and Continuous Diffusion Language Models](#generative-models)
 2. [LLM & Agents](#llm-agents)
-3. [Graphs](#graphs)
+3. [Structured Data & Graphs](#structured-data-graphs)
 
 (<em><sup>*</sup> denotes co-first authors</em>)
 
@@ -138,7 +138,7 @@ Xingjian Tao, Yiwei Wang, Yujun Cai, **Yihong Luo**, Kai Han, Jing Tang <br />
 Findings of ACL 2026 <br />
 [[Paper]](https://aclanthology.org/2026.findings-acl.1034/) <br />
 
-<h2 id="graphs">Graphs</h2>
+<h2 id="structured-data-graphs">Structured Data &amp; Graphs</h2>
 
 <strong><font style="color:#1f57b8">Mitigating Structural Overfitting: A Distribution-Aware Rectification Framework for Missing Feature Imputation</font></strong><br />
 Yifan Song<sup>*</sup>, Fenglin Yu<sup>*</sup>, **Yihong Luo**<sup>*</sup>, Xingjian Tao, Siya Qiu, Kai Han, Jing Tang <br />
