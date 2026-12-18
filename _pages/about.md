@@ -43,9 +43,15 @@ News
 Publications
 ===
 
+My publications are organized into three categories:
+
+1. [Generative Models and Continuous Diffusion Language Models](#generative-models)
+2. [LLM & Agents](#llm-agents)
+3. [Graphs](#graphs)
+
 (<em><sup>*</sup> denotes co-first authors</em>)
 
-## Diffusion Models and Continuous Diffusion Language Models
+<h2 id="generative-models">Generative Models and Continuous Diffusion Language Models</h2>
 
 <strong><font style="color:#1f57b8">iTDM: Reinforcing Diffusion Models by Instantaneous Trajectory Distribution Matching
 </font></strong><br />
@@ -115,7 +121,7 @@ Shian Du<sup>*</sup>, **Yihong Luo**<sup>*</sup>, Wei Chen<sup>*</sup>, Jian Xu,
 CVPR 2022 <br />
 [[Paper]](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9VfuwdsAAAAJ&citation_for_view=9VfuwdsAAAAJ:qjMakFHDy7sC) <br />
 
-## LLM & Agents
+<h2 id="llm-agents">LLM &amp; Agents</h2>
 
 <strong><font style="color:#1f57b8">MemCredit: Reinforcement Learning for Memory-Based Search Agents via Retained-State Credit Assignment
 </font></strong><br />
@@ -132,7 +138,7 @@ Xingjian Tao, Yiwei Wang, Yujun Cai, **Yihong Luo**, Kai Han, Jing Tang <br />
 Findings of ACL 2026 <br />
 [[Paper]](https://aclanthology.org/2026.findings-acl.1034/) <br />
 
-## Graphs
+<h2 id="graphs">Graphs</h2>
 
 <strong><font style="color:#1f57b8">Mitigating Structural Overfitting: A Distribution-Aware Rectification Framework for Missing Feature Imputation</font></strong><br />
 Yifan Song<sup>*</sup>, Fenglin Yu<sup>*</sup>, **Yihong Luo**<sup>*</sup>, Xingjian Tao, Siya Qiu, Kai Han, Jing Tang <br />
