@@ -45,6 +45,8 @@ Publications
 
 (<em><sup>*</sup> denotes co-first authors</em>)
 
+## Diffusion Models and Continuous Diffusion Language Models
+
 <strong><font style="color:#1f57b8">iTDM: Reinforcing Diffusion Models by Instantaneous Trajectory Distribution Matching
 </font></strong><br />
 **Yihong Luo** <br />
@@ -57,11 +59,6 @@ Preprint 2026 <br />
 ICLR 2027 <br />
 [[Paper]](https://arxiv.org/abs/2611.06796) <br />
 
-<strong><font style="color:#1f57b8">MemCredit: Reinforcement Learning for Memory-Based Search Agents via Retained-State Credit Assignment
-</font></strong><br />
-Yifan Song, Zhicheng Yang, **Yihong Luo**, Jing Tang <br />
-ICLR 2027 <br />
-
 <strong><font style="color:#1f57b8">Understanding and Enabling Score Distillation in Continuous Diffusion Language Models
 </font></strong><br />
 Hao Jiang, Yujian Chen, Ruixi Chen, **Yihong Luo**, Guang Cheng, Weijian Luo, Tianyang Hu <br />
@@ -72,7 +69,6 @@ ICLR 2027 <br />
 **Yihong Luo**, Tianyang Hu, Weijian Luo, Jing Tang <br />
 ICML 2026 <br />
 [[Paper]](https://arxiv.org/abs/2603.07700) <br />
-
 
 <strong><font style="color:#1f57b8">Reinforcing Diffusion Models by Direct Group Preference Optimization
 </font></strong><br />
@@ -104,51 +100,27 @@ ICCV 2025 <br />
 ICCV 2025 <br />
 [[Paper]](https://arxiv.org/abs/2503.06652) <br />
 
-
 <strong><font style="color:#1f57b8">You Only Sample Once: Taming One-Step Text-to-Image Synthesis by Self-Cooperative Diffusion GANs</font></strong><br />
 **Yihong Luo**, Xiaolong Chen, Xinghua Qu, Tianyang Hu, Jing Tang <br />
 ICLR 2025 <br />
 [[Paper]](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9VfuwdsAAAAJ&citation_for_view=9VfuwdsAAAAJ:IjCSPb-OGe4C) <br />
-
-<strong><font style="color:#1f57b8">Decoupled Graph Energy-based Model for Node Out-of-Distribution Detection on Heterophilic Graphs</font></strong><br />
-Yuhan Chen<sup>*</sup>, **Yihong Luo**<sup>*</sup>, Yifan Song, Pengwen Dai, Jing Tang, and Xiaochun Cao <br />
-ICLR 2025 <br />
-[[Paper]](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9VfuwdsAAAAJ&citation_for_view=9VfuwdsAAAAJ:Y0pCki6q_DkC) <br />
 
 <strong><font style="color:#1f57b8">Energy-Calibrated VAE with Test Time Free Lunch</font></strong><br />
 **Yihong Luo**, Siya Qiu, Xingjian Tao, Yujun Cai, Jing Tang <br />
 ECCV 2024 <br />
 [[Paper]](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9VfuwdsAAAAJ&citation_for_view=9VfuwdsAAAAJ:2osOgNQ5qMEC) <br />
 
-<strong><font style="color:#1f57b8">Fast Graph Sharpness-Aware Minimization for Enhancing and Accelerating Few-Shot Node Classification</font></strong><br />
-**Yihong Luo**<sup>*</sup>, Yuhan Chen<sup>*</sup>, Siya Qiu, Yiwei Wang, Chen Zhang, Yan Zhou, Xiaochun Cao, Jing Tang <br />
-NeurIPS 2024 <br />
-[[Paper]](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9VfuwdsAAAAJ&citation_for_view=9VfuwdsAAAAJ:zYLM7Y9cAGgC) <br />
-
 <strong><font style="color:#1f57b8">TO-FLOW: Efficient Continuous Normalizing Flows with Temporal Optimization adjoint with Moving Speed</font></strong><br />
 Shian Du<sup>*</sup>, **Yihong Luo**<sup>*</sup>, Wei Chen<sup>*</sup>, Jian Xu, Delu Zeng <br />
 CVPR 2022 <br />
 [[Paper]](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9VfuwdsAAAAJ&citation_for_view=9VfuwdsAAAAJ:qjMakFHDy7sC) <br />
 
-<strong><font style="color:#1f57b8">LSGNN: Towards General Graph Neural Network in Node Classification by Local Similarity</font></strong><br />
-Yuhan Chen<sup>*</sup>, **Yihong Luo**<sup>*</sup>, Jing Tang, Liang Yang, Siya Qiu, Chuan Wang, Xiaochun Cao <br />
-IJCAI 2023 <br />
-[[Paper]](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9VfuwdsAAAAJ&citation_for_view=9VfuwdsAAAAJ:UeHWp8X0CEIC) <br />
+## LLM & Agents
 
-<strong><font style="color:#1f57b8">Mitigating Structural Overfitting: A Distribution-Aware Rectification Framework for Missing Feature Imputation</font></strong><br />
-Yifan Song<sup>*</sup>, Fenglin Yu<sup>*</sup>, **Yihong Luo**<sup>*</sup>, Xingjian Tao, Siya Qiu, Kai Han, Jing Tang <br />
-SIGIR 2026 <br />
-[[Paper]](https://arxiv.org/abs/2512.06356) <br />
-
-<strong><font style="color:#1f57b8">SteadySeg: Improving Maritime Trajectory Staging by Steadiness Recognition</font></strong><br />
-Siya Qiu, **Yihong Luo**, Qiong Luo, Jing Tang <br />
-Ocean Engineering (JCR Q1) <br />
-[[Paper]](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9VfuwdsAAAAJ&citation_for_view=9VfuwdsAAAAJ:Tyk-4Ss8FVUC) <br />
-
-<strong><font style="color:#1f57b8">Indexing Spatio-Temporal Maritime Trajectories for Route Prediction</font></strong><br />
-Siya Qiu, **Yihong Luo**, Mauricio Collado, Qiong Luo, Jing Tang <br />
-IEEE TKDE 2026 <br />
-[[Paper]](https://doi.org/10.1109/TKDE.2026.3657211) <br />
+<strong><font style="color:#1f57b8">MemCredit: Reinforcement Learning for Memory-Based Search Agents via Retained-State Credit Assignment
+</font></strong><br />
+Yifan Song, Zhicheng Yang, **Yihong Luo**, Jing Tang <br />
+ICLR 2027 <br />
 
 <strong><font style="color:#1f57b8">EHRAG: Bridging Semantic Gaps in Lightweight GraphRAG via Hybrid Hypergraph Construction and Retrieval</font></strong><br />
 Yifan Song, Xingjian Tao, Zhicheng Yang, **Yihong Luo**, Jing Tang <br />
@@ -159,6 +131,38 @@ Findings of ACL 2026 <br />
 Xingjian Tao, Yiwei Wang, Yujun Cai, **Yihong Luo**, Kai Han, Jing Tang <br />
 Findings of ACL 2026 <br />
 [[Paper]](https://aclanthology.org/2026.findings-acl.1034/) <br />
+
+## Graphs
+
+<strong><font style="color:#1f57b8">Mitigating Structural Overfitting: A Distribution-Aware Rectification Framework for Missing Feature Imputation</font></strong><br />
+Yifan Song<sup>*</sup>, Fenglin Yu<sup>*</sup>, **Yihong Luo**<sup>*</sup>, Xingjian Tao, Siya Qiu, Kai Han, Jing Tang <br />
+SIGIR 2026 <br />
+[[Paper]](https://arxiv.org/abs/2512.06356) <br />
+
+<strong><font style="color:#1f57b8">Indexing Spatio-Temporal Maritime Trajectories for Route Prediction</font></strong><br />
+Siya Qiu, **Yihong Luo**, Mauricio Collado, Qiong Luo, Jing Tang <br />
+IEEE TKDE 2026 <br />
+[[Paper]](https://doi.org/10.1109/TKDE.2026.3657211) <br />
+
+<strong><font style="color:#1f57b8">Decoupled Graph Energy-based Model for Node Out-of-Distribution Detection on Heterophilic Graphs</font></strong><br />
+Yuhan Chen<sup>*</sup>, **Yihong Luo**<sup>*</sup>, Yifan Song, Pengwen Dai, Jing Tang, and Xiaochun Cao <br />
+ICLR 2025 <br />
+[[Paper]](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9VfuwdsAAAAJ&citation_for_view=9VfuwdsAAAAJ:Y0pCki6q_DkC) <br />
+
+<strong><font style="color:#1f57b8">SteadySeg: Improving Maritime Trajectory Staging by Steadiness Recognition</font></strong><br />
+Siya Qiu, **Yihong Luo**, Qiong Luo, Jing Tang <br />
+Ocean Engineering (JCR Q1) <br />
+[[Paper]](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9VfuwdsAAAAJ&citation_for_view=9VfuwdsAAAAJ:Tyk-4Ss8FVUC) <br />
+
+<strong><font style="color:#1f57b8">Fast Graph Sharpness-Aware Minimization for Enhancing and Accelerating Few-Shot Node Classification</font></strong><br />
+**Yihong Luo**<sup>*</sup>, Yuhan Chen<sup>*</sup>, Siya Qiu, Yiwei Wang, Chen Zhang, Yan Zhou, Xiaochun Cao, Jing Tang <br />
+NeurIPS 2024 <br />
+[[Paper]](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9VfuwdsAAAAJ&citation_for_view=9VfuwdsAAAAJ:zYLM7Y9cAGgC) <br />
+
+<strong><font style="color:#1f57b8">LSGNN: Towards General Graph Neural Network in Node Classification by Local Similarity</font></strong><br />
+Yuhan Chen<sup>*</sup>, **Yihong Luo**<sup>*</sup>, Jing Tang, Liang Yang, Siya Qiu, Chuan Wang, Xiaochun Cao <br />
+IJCAI 2023 <br />
+[[Paper]](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9VfuwdsAAAAJ&citation_for_view=9VfuwdsAAAAJ:UeHWp8X0CEIC) <br />
 
 
 
