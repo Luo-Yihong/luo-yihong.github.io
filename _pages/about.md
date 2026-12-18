@@ -11,7 +11,9 @@ redirect_from:
 
 Short Bio
 ===
-I received my Ph.D. degree from [Hong Kong University of Science and Technology](https://hkust.edu.hk/), supervised by Prof. [Jing Tang](https://scholar.google.com/citations?hl=zh-CN&user=0S4cpyoAAAAJ). My research interests are developing **Efficient and Powerful Generative Models**, and building **Few-Step Text-to-Image/Video Diffusion Models** for high-quality and real-time generation. 
+I received my Ph.D. degree from [Hong Kong University of Science and Technology](https://hkust.edu.hk/), supervised by Prof. [Jing Tang](https://scholar.google.com/citations?hl=zh-CN&user=0S4cpyoAAAAJ). My research is driven by a simple belief: **making intelligence orders of magnitude faster and cheaper unlocks fundamentally new forms of intelligence**. By advancing **efficient & powerful generative models** across images, video, and language, I aim to break the compute barrier and bring **instantaneous, affordable, and powerful intelligence** to humanity—making **real-time multimodal creation, reasoning, and world simulation** an everyday utility rather than a computational privilege.
+
+<!-- I received my Ph.D. degree from [Hong Kong University of Science and Technology](https://hkust.edu.hk/), supervised by Prof. [Jing Tang](https://scholar.google.com/citations?hl=zh-CN&user=0S4cpyoAAAAJ). My research interests are developing **Efficient and Powerful Generative Models**, and building **Few-Step Text-to-Image/Video Diffusion Models** for high-quality and real-time generation. -->
 
 Academic Service: reviewer for ICML, ICLR, NeurIPS, CVPR, ICCV, etc.
 
