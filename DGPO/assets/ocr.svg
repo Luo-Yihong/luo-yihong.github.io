@@ -1,0 +1,47 @@
+<svg viewBox="0 0 360 238" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif" font-size="13.5" fill="#38475e" role="img">
+<title>OCR accuracy training curves on SD3.5-Medium</title><desc>DGPO trains about 19 times faster than Flow-GRPO. Redrawn from paper Figure 3.</desc>
+<path d="M41 170.22 L344 170.22" stroke="#c9d2df" stroke-dasharray="3 4" stroke-width="0.85"/>
+<text x="33" y="174.72" text-anchor="end" >0.6</text>
+<path d="M41 130.67 L344 130.67" stroke="#c9d2df" stroke-dasharray="3 4" stroke-width="0.85"/>
+<text x="33" y="135.17" text-anchor="end" >0.7</text>
+<path d="M41 91.11 L344 91.11" stroke="#c9d2df" stroke-dasharray="3 4" stroke-width="0.85"/>
+<text x="33" y="95.61" text-anchor="end" >0.8</text>
+<path d="M41 51.56 L344 51.56" stroke="#c9d2df" stroke-dasharray="3 4" stroke-width="0.85"/>
+<text x="33" y="56.06" text-anchor="end" >0.9</text>
+<path d="M41 12.0 L344 12.0" stroke="#c9d2df" stroke-dasharray="3 4" stroke-width="0.85"/>
+<text x="33" y="16.5" text-anchor="end" >1.0</text>
+<text x="41.0" y="209" text-anchor="middle" >0</text>
+<path d="M111.47 12 L111.47 190" stroke="#c9d2df" stroke-dasharray="3 4" stroke-width="0.85"/>
+<text x="111.47" y="209" text-anchor="middle" >50</text>
+<path d="M181.93 12 L181.93 190" stroke="#c9d2df" stroke-dasharray="3 4" stroke-width="0.85"/>
+<text x="181.93" y="209" text-anchor="middle" >100</text>
+<path d="M252.4 12 L252.4 190" stroke="#c9d2df" stroke-dasharray="3 4" stroke-width="0.85"/>
+<text x="252.4" y="209" text-anchor="middle" >150</text>
+<path d="M322.86 12 L322.86 190" stroke="#c9d2df" stroke-dasharray="3 4" stroke-width="0.85"/>
+<text x="322.86" y="209" text-anchor="middle" >200</text>
+<path d="M41 12 V190 H344" fill="none" stroke="#647186" stroke-width="1.15"/>
+<text x="192.5" y="234" text-anchor="middle" font-size="14.5" fill="#2b384d">Training time (hours)</text>
+<path d="M41 42.84 L332.44 42.84" stroke="#db7040" stroke-dasharray="4 3" opacity=".75"/>
+<polyline points="41.0,178.22 78.74,142.51 116.86,110.34 153.67,72.86 189.35,55.37 224.65,48.55 261.27,46.31 296.2,43.71 332.44,42.84" stroke="#db7040" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<rect x="38.00" y="175.22" width="6" height="6" fill="#db7040" stroke="white" stroke-width="1"/>
+<rect x="75.74" y="139.51" width="6" height="6" fill="#db7040" stroke="white" stroke-width="1"/>
+<rect x="113.86" y="107.34" width="6" height="6" fill="#db7040" stroke="white" stroke-width="1"/>
+<rect x="150.67" y="69.86" width="6" height="6" fill="#db7040" stroke="white" stroke-width="1"/>
+<rect x="186.35" y="52.37" width="6" height="6" fill="#db7040" stroke="white" stroke-width="1"/>
+<rect x="221.65" y="45.55" width="6" height="6" fill="#db7040" stroke="white" stroke-width="1"/>
+<rect x="258.27" y="43.31" width="6" height="6" fill="#db7040" stroke="white" stroke-width="1"/>
+<rect x="293.20" y="40.71" width="6" height="6" fill="#db7040" stroke="white" stroke-width="1"/>
+<rect x="329.44" y="39.84" width="6" height="6" fill="#db7040" stroke="white" stroke-width="1"/>
+<polyline points="41.0,174.18 56.5,37.12 72.0,28.93 87.51,28.22 103.01,25.78 118.51,23.71 134.01,24.46 149.52,25.69 165.02,24.34" stroke="#245bc5" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<circle cx="41.0" cy="174.18" r="3.25" fill="#245bc5" stroke="white" stroke-width="1"/>
+<circle cx="56.5" cy="37.12" r="3.25" fill="#245bc5" stroke="white" stroke-width="1"/>
+<circle cx="72.0" cy="28.93" r="3.25" fill="#245bc5" stroke="white" stroke-width="1"/>
+<circle cx="87.51" cy="28.22" r="3.25" fill="#245bc5" stroke="white" stroke-width="1"/>
+<circle cx="103.01" cy="25.78" r="3.25" fill="#245bc5" stroke="white" stroke-width="1"/>
+<circle cx="118.51" cy="23.71" r="3.25" fill="#245bc5" stroke="white" stroke-width="1"/>
+<circle cx="134.01" cy="24.46" r="3.25" fill="#245bc5" stroke="white" stroke-width="1"/>
+<circle cx="149.52" cy="25.69" r="3.25" fill="#245bc5" stroke="white" stroke-width="1"/>
+<circle cx="165.02" cy="24.34" r="3.25" fill="#245bc5" stroke="white" stroke-width="1"/>
+<text x="262" y="140" text-anchor="middle" font-size="30" font-weight="700" letter-spacing="-1.2" fill="#245bc5" stroke="#f6f9fe" stroke-width="6" paint-order="stroke">≈19×</text>
+<text x="262" y="159" text-anchor="middle" font-size="15" fill="#245bc5" stroke="#f6f9fe" stroke-width="5" paint-order="stroke">faster</text>
+</svg>
