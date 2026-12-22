@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DGPO · Reinforcing Diffusion Models by Direct Group Preference Optimization</title>
+  <meta name="description" content="DGPO learns from group preferences with deterministic ODE sampling. Explore 15 visual comparisons and results on GenEval, OCR and PickScore. ICLR 2026.">
+  <meta property="og:title" content="DGPO · Direct Group Preference Optimization">
+  <meta property="og:description" content="Online reinforcement learning for diffusion models with roughly 20× faster training than Flow-GRPO. ICLR 2026.">
+  <meta property="og:url" content="https://luo-yihong.github.io/DGPO/">
+  <meta property="og:image" content="https://luo-yihong.github.io/DGPO/assets/preview.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#fffdf9">
+  <link rel="canonical" href="https://luo-yihong.github.io/DGPO/">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="project.js" defer></script>
+</head>
+<body id="overview">
+<svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .8a11.5 11.5 0 0 0-3.64 22.4c.57.1.78-.25.78-.55v-2.16c-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.02 1.75 2.69 1.25 3.35.96.11-.74.41-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.92 10.92 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.12 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.42.36.78 1.06.78 2.14v3.16c0 .31.21.66.79.55A11.5 11.5 0 0 0 12 .8Z"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></symbol>
+  <symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h1"/></symbol>
+</svg>
+<header>
+  <nav class="wide" aria-label="Project">
+    <a class="brand" href="#overview"><img src="assets/mark.svg" width="34" height="34" alt="">DGPO</a>
+    <div class="navlinks">
+      <a href="#overview" aria-current="location">Overview</a>
+      <a href="#method">Method</a>
+      <a href="#results">Results</a>
+      <a href="#citation">Citation</a>
+    </div>
+    <a class="repo" href="https://github.com/Luo-Yihong/DGPO" aria-label="GitHub repository"><svg><use href="#github"/></svg>GitHub<svg class="external"><use href="#arrow"/></svg></a>
+  </nav>
+</header>
+<main>
+  <div class="intro">
+    <canvas id="flow" aria-hidden="true"></canvas>
+    <a class="venue" href="https://openreview.net/forum?id=jymuXl8GYi" title="View on OpenReview"><span></span>ICLR 2026<span></span></a>
+    <h1>Reinforcing Diffusion Models by <em>Direct Group Preference Optimization</em></h1>
+    <div class="authors">
+      <a href="https://luo-yihong.github.io/">Yihong Luo<sup>1</sup></a>
+      <a href="https://hu-tianyang.github.io/">Tianyang Hu<sup>2</sup></a>
+      <a href="https://scholar.google.com/citations?user=0S4cpyoAAAAJ">Jing Tang<sup>3,1</sup></a>
+    </div>
+    <div class="affiliations">
+      <span><sup>1</sup> HKUST</span>
+      <span><sup>2</sup> CUHK (Shenzhen)</span>
+      <span><sup>3</sup> HKUST (Guangzhou)</span>
+    </div>
+    <div class="links">
+      <a class="btn primary" href="https://arxiv.org/pdf/2510.08425"><svg viewBox="0 0 24 24"><path d="M14 2H5a1 1 0 0 0-1 1v18a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V8Zm0 0v6h6M8 12h8M8 16h6"/></svg>Paper</a>
+      <a class="btn" href="https://arxiv.org/abs/2510.08425"><svg viewBox="0 0 24 24" stroke-width="2.3"><path d="M3 3l17.5 18M5 21 20 3M9 2l12 13"/></svg>arXiv</a>
+      <a class="btn" href="https://github.com/Luo-Yihong/DGPO"><svg><use href="#github"/></svg>Code</a>
+      <a class="btn" href="#citation"><svg viewBox="0 0 24 24"><path d="M8 3C5 3 5 5 5 7v2c0 2-1 3-3 3 2 0 3 1 3 3v2c0 2 0 4 3 4M16 3c3 0 3 2 3 4v2c0 2 1 3 3 3-2 0-3 1-3 3v2c0 2 0 4-3 4"/></svg>BibTeX</a>
+    </div>
+  </div>
+
+  <section class="gallery wide" aria-label="DGPO generations" aria-roledescription="carousel">
+    <div class="rail">
+      <button class="round prev" aria-label="Previous samples"><svg><use href="#next"/></svg></button>
+      <div id="samples" aria-live="polite"></div>
+      <button class="round next" aria-label="Next samples"><svg><use href="#next"/></svg></button>
+    </div>
+    <div class="under">
+      <span><b>DGPO samples</b> · Select an image to compare models</span>
+      <div id="pages"></div>
+    </div>
+    <noscript><img src="assets/composition-dgpo.jpg" alt="DGPO composition samples"><img src="assets/text-dgpo.jpg" alt="DGPO text samples"><img src="assets/preference-dgpo.jpg" alt="DGPO preference samples"></noscript>
+  </section>
+
+  <section class="metrics wide" aria-label="Key results on Stable Diffusion 3.5 Medium">
+    <div><strong>~20×</strong>Faster training vs. Flow-GRPO</div>
+    <div><strong>0.97</strong>GenEval score</div>
+    <div><strong>0.96</strong>OCR accuracy</div>
+    <div><strong>23.89</strong>PickScore</div>
+  </section>
+  <section class="content" id="method">
+    <h2>Method</h2>
+    <p class="lead">Direct Group Preference Optimization (DGPO) lets diffusion models keep their fast, deterministic samplers during online reinforcement learning. For each prompt, DGPO compares groups of completed images and learns from their relative rewards. Each update uses a single sampled noise level per group, avoiding the cost of training on the full denoising trajectory.</p>
+    <div class="steps">
+      <article>
+        <svg viewBox="0 0 160 74" aria-hidden="true"><g id="paths"></g></svg>
+        <h3>Generate a group</h3>
+        <p>For each prompt, generate 24 images from different noise seeds with a 10-step ODE sampler.</p>
+      </article>
+      <article>
+        <svg viewBox="0 0 160 74" aria-hidden="true"><path d="M4 37h152" stroke-dasharray="3 4" stroke="#888"/><path d="M17 37v22m18-22v14m18-14v26m18-26v7" stroke="#868481" stroke-width="11"/><path d="M89 37V22m18 15V9m18 28V27m18 10V16" stroke-width="11"/></svg>
+        <h3>Compare rewards</h3>
+        <p>Split the images at the group mean. Give more weight to samples whose rewards fall farther above or below it.</p>
+      </article>
+      <article>
+        <svg viewBox="0 0 160 74" aria-hidden="true"><g id="curves"></g></svg>
+        <h3>Learn the preference</h3>
+        <p>At a shared noise level, update the model to favor the higher-reward group over the other group, relative to a reference model.</p>
+      </article>
+    </div>
+    <details>
+      <summary>Group preference objective</summary>
+      <p>For a prompt <i>c</i>, let <i>G</i>⁺ contain the images with rewards above the group mean and <i>G</i>⁻ contain the rest. DGPO maximizes the expected log probability of preferring <i>G</i>⁺ over <i>G</i>⁻. The Bradley–Terry model gives this probability as</p>
+      <div class="equation"><i>p</i><sub>θ</sub>(<i>G</i>⁺ ≻ <i>G</i>⁻ | <i>c</i>) = σ( <i>R</i><sub>θ</sub>(<i>G</i>⁺ | <i>c</i>) − <i>R</i><sub>θ</sub>(<i>G</i>⁻ | <i>c</i>) ).</div>
+      <p>Each group reward <i>R</i><sub>θ</sub> sums the model’s implicit rewards, weighted by absolute standardized advantage. The training loss compares denoising errors against a reference model. All images in the group share the same timestep and noise draw. We exclude the lowest timesteps to reduce overfitting to artifacts from few-step sampling.</p>
+    </details>
+    <a class="detail" href="https://arxiv.org/pdf/2510.08425#page=5">See Algorithm 1 in the paper <svg class="external"><use href="#arrow"/></svg></a>
+  </section>
+
+  <section class="content" id="results">
+    <h2>Results</h2>
+    <p class="lead">We trained SD3.5-Medium separately for each task. In every experiment, DGPO outperformed Flow-GRPO on the target metric and all five measures of image quality and preference on DrawBench.</p>
+    <div id="tasks" role="group" aria-label="Training task">
+      <button aria-pressed="true">Composition</button>
+      <button aria-pressed="false">Text rendering</button>
+      <button aria-pressed="false">Preference</button>
+    </div>
+    <div id="scores" aria-live="polite">
+      <h3 id="finding"></h3>
+      <table>
+        <caption class="sr">Evaluation metrics, higher is better</caption>
+        <thead><tr><th scope="col">Metric ↑</th><th scope="col">SD3.5-M</th><th scope="col">Flow-GRPO</th><th scope="col">DGPO</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="note">The first row shows the training target. The remaining rows measure image quality and preference on held-out prompts. See <a href="https://arxiv.org/pdf/2510.08425#page=7">Table 2</a> and <a href="https://arxiv.org/pdf/2510.08425#page=1">Figures 1</a> and <a href="https://arxiv.org/pdf/2510.08425#page=8">3</a> for scores and training times.</p>
+  </section>
+
+  <section class="content" id="citation">
+    <div class="cite-heading">
+      <h2>BibTeX</h2>
+      <button class="btn" id="copyBib"><svg><use href="#copy"/></svg><span aria-live="polite">Copy BibTeX</span></button>
+    </div>
+    <pre><code>@inproceedings{luo2026dgpo,
+  title     = {Reinforcing Diffusion Models by Direct Group Preference Optimization},
+  author    = {Yihong Luo and Tianyang Hu and Jing Tang},
+  booktitle = {The Fourteenth International Conference on Learning Representations},
+  year      = {2026}
+}</code></pre>
+  </section>
+</main>
+<footer class="wide"><a href="https://luo-yihong.github.io/">Yihong Luo</a><a href="#overview">Back to top <svg><use href="#arrow"/></svg></a></footer>
+
+<dialog aria-labelledby="prompt">
+  <div class="dialog-head">
+    <div><p id="taskName"></p><h2 id="prompt"></h2></div>
+    <button class="round close" aria-label="Close comparison" autofocus><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div id="compare"></div>
+  <div class="dialog-foot">
+    <span>Same prompt and initial noise</span>
+    <button class="round prev" aria-label="Previous comparison"><svg><use href="#next"/></svg></button>
+    <span id="counter"></span>
+    <button class="round next" aria-label="Next comparison"><svg><use href="#next"/></svg></button>
+  </div>
+</dialog>
+</body>
+</html>
