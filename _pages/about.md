@@ -125,10 +125,10 @@ CVPR 2022 <br />
 
 <h2 id="llm-agents">LLM &amp; Agents</h2>
 
-<strong><font style="color:#1f57b8">MemCredit: Reinforcement Learning for Memory-Based Search Agents via Retained-State Credit Assignment
-</font></strong><br />
+<strong><font style="color:#1f57b8">Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment</font></strong><br />
 Yifan Song, Zhicheng Yang, **Yihong Luo**, Jing Tang <br />
 ICLR 2027 <br />
+[[Paper]](https://arxiv.org/abs/2612.34425) [[Code]](https://github.com/yfsong00/MemCredit) [[Project]](https://luo-yihong.github.io/Messi/) <br />
 
 <strong><font style="color:#1f57b8">EHRAG: Bridging Semantic Gaps in Lightweight GraphRAG via Hybrid Hypergraph Construction and Retrieval</font></strong><br />
 Yifan Song, Xingjian Tao, Zhicheng Yang, **Yihong Luo**, Jing Tang <br />

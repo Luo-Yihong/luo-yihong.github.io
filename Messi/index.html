@@ -8,10 +8,12 @@
 <meta name="description" content="Messi trains search agents to retain useful evidence by assigning credit to the reasoning, search and memory update behind each turn.">
 <meta name="citation_conference_title" content="International Conference on Learning Representations">
 <meta name="citation_publication_date" content="2027">
-<meta name="citation_title" content="Messi: Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment">
+<meta name="citation_title" content="Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment">
+<meta name="citation_arxiv_id" content="2612.34425">
+<meta name="citation_pdf_url" content="https://arxiv.org/pdf/2612.34425">
 <meta name="citation_author" content="Yifan Song">
-<meta name="citation_author" content="Goat Yang">
-<meta name="citation_author" content="Cristiano Luo">
+<meta name="citation_author" content="Zhicheng Yang">
+<meta name="citation_author" content="Yihong Luo">
 <meta name="citation_author" content="Jing Tang">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA3MCIgZmlsbD0ibm9uZSI+CjxwYXRoIGQ9Ik0zIDEwIDMyIDNsMjkgN3YyMmMwIDE3LTEyIDI3LTI5IDM1QzE1IDU5IDMgNDkgMyAzMloiIGZpbGw9IiMwYjIyNDQiLz4KPHBhdGggZD0iTTggMTQgMzIgOGwyNCA2djE4YzAgMTMtOSAyMi0yNCAyOUMxNyA1NCA4IDQ1IDggMzJaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBmaWxsPSIjNzFjOWZjIiBkPSJNMTIgMTdsOS0ydjM1Yy02LTUtOS0xMS05LTE4Wm0xNS00IDUtMSA1IDF2NDFsLTUgMy01LTNabTE2IDIgOSAydjE1YzAgNy0zIDEzLTkgMThaIi8+CjxjaXJjbGUgY3g9IjMyIiBjeT0iMzIiIHI9IjE2IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMwYjIyNDQiIHN0cm9rZS13aWR0aD0iMi44Ii8+CjxwYXRoIGZpbGw9IiMwYjIyNDQiIGQ9Im0zMiAyNCA4IDYtMyA5SDI3bC0zLTlabS02LTcgNiA0IDYtNFptLTkgOSAzIDctMyA2Wm0zMCAwLTMgNyAzIDZaTTIxIDQzbDctMSA0IDZabTIyIDAtNy0xLTQgNloiLz4KPHBhdGggc3Ryb2tlPSIjMGIyMjQ0IiBzdHJva2Utd2lkdGg9IjIiIGQ9Ik0zMiAxOXY3bS0xMyA2IDctMm0xMiAwIDcgMk0yOCAzN2wtMiA3bTEwLTcgMiA3Ii8+Cjwvc3ZnPg==">
 <style>
@@ -59,9 +61,9 @@ sup{font-size:.65em;line-height:0;vertical-align:super;font-weight:650}
 .actions{gap:13px;margin-top:clamp(24px,2.25vw,36px)}
 .button{justify-content:center;gap:10px;min-width:126px;height:49px;border:1.5px solid #b4c4d5;padding:0 24px;font-size:1.03rem;font-weight:680;line-height:1;border-radius:10px;background:#fff;transition:background .18s,border-color .18s,transform .18s,box-shadow .18s}
 .button .icon{height:21px;width:21px;stroke-width:2.1}
-.button:not(:disabled):hover{border-color:var(--ink);background:#eef8ff;transform:translateY(-2px);box-shadow:0 4px 9px #0b22440b}
+.button:hover{border-color:var(--ink);background:#eef8ff;transform:translateY(-2px);box-shadow:0 4px 9px #0b22440b}
 .primary{background:var(--ink);color:white;border-color:var(--ink)}
-.primary:hover{background:#183967}
+.button.primary:hover{background:#183967}
 .art{width:100%;display:flex;justify-content:flex-end;position:relative;isolation:isolate}
 .art img{width:100%;position:relative;left:2%;mix-blend-mode:multiply}
 .stats{background:#eaf6ff;border-block:1px solid #d7ecfa;position:relative;overflow:hidden}
@@ -250,7 +252,6 @@ footer small{width:100%;order:3}footer .brand{font-size:1.4rem}
 .actions .button>span{display:flex;flex-direction:column;line-height:1.12;gap:3px}
 .actions .button small{font-size:.79rem;letter-spacing:0;font-weight:540;color:#52647b;white-space:nowrap}
 .actions .primary small{color:#a4dbff;font-weight:670;letter-spacing:.035em}
-.actions .pending{cursor:default;background:#f5f8fb;border-color:#d3dfea;color:#455874;opacity:1}
 @media(max-width:1050px){.actions .button{min-width:115px;padding:0 12px;gap:8px}}
 @media(max-width:850px){.actions .button{min-width:0;padding:0 10px;gap:7px}}
 @media(max-width:760px){.actions .button{flex:1;max-width:143px}}
@@ -277,7 +278,7 @@ footer small{width:100%;order:3}footer .brand{font-size:1.4rem}
 .portugal nav a:hover,.portugal .authors a:hover,.portugal footer a:hover{color:#bd102b}
 .portugal .schools,.portugal .prose,.portugal .contact a{color:#355c50}
 .portugal .primary{background:#bf102b;border-color:#bf102b}
-.portugal .button:not(:disabled):hover{background:#e7f6ed}
+.portugal .button:hover{background:#e7f6ed}
 .portugal .button.primary:hover{background:#a80d24;border-color:#a80d24}
 .portugal .primary small{color:#ffeaaf}
 .portugal .stats{background:#eaf7f0;border-color:#cce7d8}
@@ -395,9 +396,9 @@ footer small{width:100%;order:3}footer .brand{font-size:1.4rem}
 <span><sup>2</sup><span>Hong Kong University of Science and Technology</span></span>
 </div>
 <div class="actions">
-<button class="button pending" type="button" disabled><svg class="icon" aria-hidden="true"><use href="#paper"/></svg><span>Paper<small>Coming soon</small></span></button>
-<a class="button" href="https://github.com/yfsong00/MemCredit" target="_blank" rel="noopener noreferrer" title="yfsong00/MemCredit on GitHub"><svg class="icon" aria-hidden="true"><use href="#code"/></svg><span>Code<small>Coming soon</small></span></a>
-<a class="button primary" href="#citation"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg><span>BibTeX<small>ICLR 2027</small></span></a>
+<a class="button primary" href="https://arxiv.org/abs/2612.34425" target="_blank" rel="noopener noreferrer" title="arXiv:2612.34425"><svg class="icon" aria-hidden="true"><use href="#paper"/></svg><span>Paper<small>arXiv</small></span></a>
+<a class="button" href="https://github.com/yfsong00/MemCredit" target="_blank" rel="noopener noreferrer" title="yfsong00/MemCredit on GitHub"><svg class="icon" aria-hidden="true"><use href="#code"/></svg><span>Code<small>GitHub</small></span></a>
+<a class="button" href="#citation"><svg class="icon" aria-hidden="true"><use href="#quote"/></svg><span>BibTeX<small>ICLR 2027</small></span></a>
 </div>
 </div>
 <div class="art">
@@ -493,13 +494,14 @@ footer small{width:100%;order:3}footer .brand{font-size:1.4rem}
 <div class="section reading">
 <h2 class="section-title"><svg class="icon" aria-hidden="true"><use href="#ball"/></svg><span>Citation</span></h2>
 <div class="bib">
-<div class="bib-head"><b>BibTeX</b><div><a href="data:application/x-bibtex;charset=utf-8,%40inproceedings%7Bsong2027reinforcing%2C%0A%20%20title%20%20%20%20%20%3D%20%7BReinforcing%20Memory-Based%20Search%20Agents%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20via%20Retained-State%20Credit%20Assignment%7D%2C%0A%20%20author%20%20%20%20%3D%20%7BYifan%20Song%20and%20Zhicheng%20Yang%20and%20Yihong%20Luo%20and%20Jing%20Tang%7D%2C%0A%20%20booktitle%20%3D%20%7BInternational%20Conference%20on%20Learning%20Representations%20%28ICLR%29%7D%2C%0A%20%20year%20%20%20%20%20%20%3D%20%7B2027%7D%0A%7D%0A" download="song2027reinforcing.bib"><svg class="icon" aria-hidden="true"><use href="#download"/></svg> .bib</a><button type="button" id="copy"><svg class="icon" aria-hidden="true"><use href="#copyIcon"/></svg><span><span>Copy</span></span></button></div></div>
+<div class="bib-head"><b>BibTeX</b><div><a href="data:application/x-bibtex;charset=utf-8,%40inproceedings%7Bsong2027reinforcing%2C%0A%20%20title%20%20%20%20%20%3D%20%7BReinforcing%20Memory-Based%20Search%20Agents%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20via%20Retained-State%20Credit%20Assignment%7D%2C%0A%20%20author%20%20%20%20%3D%20%7BYifan%20Song%20and%20Zhicheng%20Yang%20and%20Yihong%20Luo%20and%20Jing%20Tang%7D%2C%0A%20%20booktitle%20%3D%20%7BInternational%20Conference%20on%20Learning%20Representations%20%28ICLR%29%7D%2C%0A%20%20year%20%20%20%20%20%20%3D%20%7B2027%7D%2C%0A%20%20url%20%20%20%20%20%20%20%3D%20%7Bhttps%3A%2F%2Farxiv.org%2Fabs%2F2612.34425%7D%0A%7D%0A" download="song2027reinforcing.bib"><svg class="icon" aria-hidden="true"><use href="#download"/></svg> .bib</a><button type="button" id="copy"><svg class="icon" aria-hidden="true"><use href="#copyIcon"/></svg><span><span>Copy</span></span></button></div></div>
 <pre><code id="bibtex">@inproceedings{song2027reinforcing,
   title     = {Reinforcing Memory-Based Search Agents
                via Retained-State Credit Assignment},
   author    = {Yifan Song and Zhicheng Yang and Yihong Luo and Jing Tang},
   booktitle = {International Conference on Learning Representations (ICLR)},
-  year      = {2027}
+  year      = {2027},
+  url       = {https://arxiv.org/abs/2612.34425}
 }</code></pre>
 <div id="copyStatus" class="sr" role="status"></div>
 </div>
